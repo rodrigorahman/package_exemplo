@@ -1,7 +1,6 @@
 name: package_exemplo
 description: "A new Flutter package project."
-version: 0.0.1
-homepage:
+version: 1.0.0
 
 environment:
   sdk: ^3.9.2
